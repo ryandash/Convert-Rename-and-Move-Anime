@@ -258,10 +258,6 @@ function Process-StyleLine {
         [ref]$Shadow
     )
 
-    if ($OutlineParsed) {
-        $Fields[16] = Format-AssNumber ($Outline / $script:ScaleX)
-    }
-
     if ($ShadowParsed) {
         $Fields[17] = Format-AssNumber ($Shadow / $script:ScaleX)
     }
