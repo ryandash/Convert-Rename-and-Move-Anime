@@ -1,1 +1,1 @@
-vsdrba[cuda] @ git+https://github.com/ryandash/VS-DRBA.git@main
+vsdrba @ git+https://github.com/routineLife1/VS-DRBA.git@main
