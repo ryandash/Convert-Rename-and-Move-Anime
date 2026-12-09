@@ -40,7 +40,7 @@ Interoplate anime to 48fps using rife and upscale anime to 4k in vapoursynth, Re
 - [FFmpeg](https://github.com/BtbN/FFmpeg-Builds/releases)
 - [NVEnc](https://github.com/rigaya/NVEnc/releases)
 - [Python](https://www.python.org/downloads/)
-- [VS-DRBA (upstream)](https://github.com/routineLife1/VS-DRBA)
+- [VS-DRBA](https://github.com/routineLife1/VS-DRBA)
 - Anime4k shaders can be downloaded from repository or directly from [Anime4k](https://github.com/bloc97/Anime4K) (Shaders in repository are the original anime4k shaders merged together into 1 file for each mode for simplicity)
 
 ## Instructions:
